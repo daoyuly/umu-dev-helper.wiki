@@ -4,3 +4,5 @@
 4. 静态blog，采用hexo方案，http://www.igithub.com/
 5. 自动化测试case，数据导入导出功能
 6. git tag的实践
+7. 大幕上的音频播放技术调研
+8. 大幕上实时数据－socket调研
